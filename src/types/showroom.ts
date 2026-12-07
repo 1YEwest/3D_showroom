@@ -4,9 +4,9 @@ export type StudioTheme = 'light' | 'dark';
 
 export type ModalMode = 'reserve' | 'test-drive' | null;
 
-export type ModelCategory = 'all' | 'm4' | 'track' | 'coupe';
+export type ModelCategory = 'all' | 'm4' | 'track';
 
-export type DriveFilter = 'all' | 'xDrive' | 'RWD';
+export type DriveFilter = 'all' | 'xDrive';
 
 export interface CarModelSpec {
   id: string;

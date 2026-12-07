@@ -66,7 +66,7 @@ export const CarViewer3D: React.FC<CarViewer3DProps> = ({
   const [isLoaded, setIsLoaded] = useState<boolean>(false);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [autoRotate, setAutoRotate] = useState<boolean>(true);
-  const [lightsOn, setLightsOn] = useState<boolean>(true);
+  const [lightsOn, setLightsOn] = useState<boolean>(false);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
 
   const sceneRef = useRef<THREE.Scene | null>(null);

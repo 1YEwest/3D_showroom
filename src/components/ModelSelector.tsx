@@ -18,7 +18,6 @@ const CATEGORY_TABS: { id: ModelCategory; label: string }[] = [
   { id: 'all', label: 'Все модели' },
   { id: 'track', label: 'Track / Widebody' },
   { id: 'm4', label: 'M4 Competition' },
-  { id: 'coupe', label: 'Classic Coupé' },
 ];
 
 export const ModelSelector: React.FC<ModelSelectorProps> = ({
@@ -78,7 +77,6 @@ export const ModelSelector: React.FC<ModelSelectorProps> = ({
               >
                 <option value="all">Привод: Любой</option>
                 <option value="xDrive">M xDrive (Полный)</option>
-                <option value="RWD">Задний (RWD)</option>
               </select>
             </label>
 
