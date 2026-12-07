@@ -1,0 +1,244 @@
+# Exported from m4_adro.glb
+
+newmtl bBMW_M4CompetitionG82TNR0_2021_CallipersCalliperGloss_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 0.1559 0.1559 0.1559
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+
+newmtl b_TNRRims_125A20NaBrakeDisc_ForgedDrilled_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_0.png
+
+newmtl rim_B
+Ns 102.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.6587 0.6587 0.6587
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_1.png
+
+newmtl material
+Ns 123.00
+Ka 0.000 0.000 0.000
+Kd 0.3717 0.3404 0.3404
+Ks 0.6520 0.6520 0.6520
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+
+newmtl b_TNRRims_125A20NaTireBlur_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_3.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021Carbon1_Material_004
+Ns 52.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.5749 0.5749 0.5749
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_5.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021Coloured_Material_008
+Ns 63.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.6721 0.6721 0.6721
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_7.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021Hood3b_Grille1_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_8.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021PaintTNR_Material_008
+Ns 102.00
+Ka 0.000 0.000 0.000
+Kd 0.5728 0.6046 0.6106
+Ks 0.4710 0.4710 0.4710
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021Wing3b_Badge_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_9.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021EngineA_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_10.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021GrilleNoAlpha5A_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_11.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021GrilleNoAlpha6A_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_12.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021GrilleNoAlpha7A_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_13.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021GrilleNoAlpha8A_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_14.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021GrilleNoAlpha9A_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_15.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021InteriorA_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_16.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021BadgeD_Material1
+Ns 87.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_17.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021Base_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 0.0000 0.0000 0.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021GrilleAlpha1D_Material1
+Ns 23.00
+Ka 0.000 0.000 0.000
+Kd 0.5170 0.5170 0.5170
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_19.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021GrilleNoAlpha2D_Material1
+Ns 115.00
+Ka 0.000 0.000 0.000
+Kd 0.0000 0.0000 0.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021LightD_Material1
+Ns 124.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.2430 0.2430 0.2430
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_20.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021ManufacturerPlateD_Material1
+Ns 53.00
+Ka 0.000 0.000 0.000
+Kd 1.0000 1.0000 1.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 1.0000
+illum 2
+map_Kd textures/tex_21.png
+
+newmtl untitledBMW_M4CompetitionG82TNR3_2021Window_Material1
+Ns 93.00
+Ka 0.000 0.000 0.000
+Kd 0.3496 0.3496 0.3496
+Ks 0.4810 0.4810 0.4810
+Ke 0.0000 0.0000 0.0000
+d 0.2423
+illum 2
+
+newmtl phong1
+Ns 66.00
+Ka 0.000 0.000 0.000
+Kd 0.7354 0.0000 0.0000
+Ks 0.1500 0.1500 0.1500
+Ke 0.0000 0.0000 0.0000
+d 0.9737
+illum 2
